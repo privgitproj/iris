@@ -9,7 +9,7 @@ require (
 	github.com/CloudyKit/jet/v6 v6.3.1
 	github.com/Joker/jade v1.1.3
 	github.com/Shopify/goreferrer v0.0.0-20240724165105-aceaa0259138
-	github.com/andybalholm/brotli v1.1.1
+	github.com/andybalholm/brotli v1.3.0
 	github.com/blang/semver/v4 v4.0.0
 	github.com/dgraph-io/badger/v4 v4.7.0
 	github.com/fatih/structs v1.1.0
